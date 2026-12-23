@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Entornos y secretos
+.env
+.env.*
+!.env.example
+
+# Builds / salida
+.next/
+out/
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# TypeScript / caches
+*.tsbuildinfo
+.next-env.d.ts
+
+# Respaldos locales
+*.bak
